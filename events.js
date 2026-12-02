@@ -264,5 +264,11 @@ harmoData([
     "props": [
       "https://ce97d0b040.clvaw-cdnwnd.com/63d00d6f221a2117a21962c3d9ff1f63/200002468-cce72cce73/700/Region%C3%A1ln%C3%AD%20KARATE%20AGILITY%20CHALLENGE.webp?ph=ce97d0b040"
     ]
+  },
+  {
+    "title": "Podzimní soustředění karate s reprezentační trenérkou Mgr. Veronikou Miškovou _ 10:00 – 13:00 tělocvična ZŠ Valašské Klobouky",
+    "date": "2026-11-08",
+    "cat": "kids",
+    "props": []
   }
 ]);
