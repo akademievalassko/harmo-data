@@ -276,5 +276,13 @@ harmoData([
     "date": "2026-11-16",
     "cat": "kids",
     "props": []
+  },
+  {
+    "title": "Regionální Karate Agility Challenge Vol. 10, tělocvična ZŠ VK",
+    "date": "2026-11-26",
+    "cat": "kids",
+    "props": [
+      "https://czpvk.cz/wp-content/uploads/2026/11/Snimek-obrazovky_21-11-2026_10648_www.email_.cz_.jpeg"
+    ]
   }
 ]);
