@@ -258,14 +258,8 @@ harmoData([
     ]
   },
   {
-    "title": "Podzimní soustředění karate s reprezentační trenérkou Mgr. Veronikou Miškovou _ 10:00 – 13:00 tělocvična ZŠ Valašské Klobouky",
-    "date": "2026-11-08",
-    "cat": "kids",
-    "props": []
-  },
-  {
-    "title": "Gymnastický workshop Nika Jáňová šéftrenérka Movement Education, tělocvična Gymnázia VK",
-    "date": "2026-11-16",
+    "title": "Regionální KARATE AGILITY CHALLENGE Vol. 11, tělocvična ZŠ VK",
+    "date": "2026-12-03",
     "cat": "kids",
     "props": []
   }
