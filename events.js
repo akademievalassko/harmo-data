@@ -261,6 +261,8 @@ harmoData([
     "title": "Regionální KARATE AGILITY CHALLENGE Vol. 11, tělocvična ZŠ VK",
     "date": "2026-12-03",
     "cat": "kids",
-    "props": []
+    "props": [
+      "https://ce97d0b040.clvaw-cdnwnd.com/63d00d6f221a2117a21962c3d9ff1f63/200002468-cce72cce73/700/Region%C3%A1ln%C3%AD%20KARATE%20AGILITY%20CHALLENGE.webp?ph=ce97d0b040"
+    ]
   }
 ]);
