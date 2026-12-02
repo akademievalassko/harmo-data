@@ -270,5 +270,11 @@ harmoData([
     "date": "2026-11-08",
     "cat": "kids",
     "props": []
+  },
+  {
+    "title": "Gymnastický workshop Nika Jáňová šéftrenérka Movement Education, tělocvična Gymnázia VK",
+    "date": "2026-11-16",
+    "cat": "kids",
+    "props": []
   }
 ]);
